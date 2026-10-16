@@ -1,0 +1,36 @@
+{
+  "categories": [
+    {
+      "id": "classics",
+      "name": "Classics"
+    },
+    {
+      "id": "adventure",
+      "name": "Adventure"
+    },
+    {
+      "id": "science-fiction",
+      "name": "Science Fiction"
+    },
+    {
+      "id": "mystery",
+      "name": "Mystery"
+    },
+    {
+      "id": "children",
+      "name": "Children's"
+    },
+    {
+      "id": "philosophy",
+      "name": "Philosophy"
+    },
+    {
+      "id": "horror",
+      "name": "Horror & Gothic"
+    },
+    {
+      "id": "romance",
+      "name": "Romance"
+    }
+  ]
+}
